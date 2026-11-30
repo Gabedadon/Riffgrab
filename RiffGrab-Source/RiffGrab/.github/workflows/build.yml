@@ -28,3 +28,21 @@ jobs:
         with:
           name: RiffGrab-Setup
           path: installer/Output/RiffGrab-Setup.exe
+
+
+
+
+
+
+
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+defaults:
+  run:
+    working-directory: RiffGrab-Source/RiffGrab
+
+jobs:
